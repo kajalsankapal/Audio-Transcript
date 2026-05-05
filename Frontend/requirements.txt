@@ -1,0 +1,2 @@
+# No Python dependencies are required for this frontend.
+# Install the JavaScript dependencies with: npm install
