@@ -3,7 +3,19 @@ venv/
 __pycache__/
 *.py[cod]
 
-uploads/
+# Runtime files
 logs/
+uploads/
+speaker_chunks/
 
 .pytest_cache/
+
+
+# Diarization runtime folders
+diarization_service/logs/
+diarization_service/uploads/
+diarization_service/speaker_chunks/
+
+# OS files
+.DS_Store
+Thumbs.db
